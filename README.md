@@ -1,7 +1,6 @@
 # Natural Induction in Gene Regulatory Networks
 
 **Main research codebase for the MSc dissertation**  
-[Repository](https://github.com/Josh999999/MSc-Final-Project)
 
 This repository contains the main model, experiment implementations, analysis and plotting utilities, regression tests, and IRIDIS job scripts for the dissertation *Natural Induction in Gene Regulatory Networks: Conditions for Transfer from Self-Modelling Networks*.
 
